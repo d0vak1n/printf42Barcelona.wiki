@@ -24,7 +24,7 @@ int	main(void)
 	ft_printf("%s %s\n", "Que pasa viejo", "como est4s");
 
 	ft_printf("%s%c\n\n", "Que pasa viej", 'a');
-
+	
 
 	//Strings
 	ft_printf("STRINGS: \n\n");
@@ -34,7 +34,7 @@ int	main(void)
 
 	ft_printf("RAUL ft_printf\t");
 	ft_printf("NULL %s NULL\n", NULL);
-	*/
+
 	//Pointers
 	
 	ft_printf("POINTERS: \n\n");
@@ -57,14 +57,53 @@ int	main(void)
 	ft_printf("RAM printf\t");
 	lenMINE = ft_printf(" %p \n", 5);
 
-	printf("lenMAC: %d, lenMINE %d\n", lenMAC, lenMINE);
+	printf("lenMAC: %d, lenMINE %d\n\n", lenMAC, lenMINE);
+	*/
+	char *str;
+	str = " %p %p \n";
+	ft_printf("MAC printf\t");
+	printf(str, LONG_MIN, LONG_MAX);
+	ft_printf("RAM printf\t");
+	ft_printf(str, LONG_MIN, LONG_MAX);
 
 	//ft_printf("MAC printf\t");
-	//printf(" %p %p \n", LONG_MIN, LONG_MAX);
+	//printf(" %p %p \n", ULONG_MAX, -ULONG_MAX);
+
+	int printedPointer1, printedPointer2;
+
+	printedPointer1 = ft_printf(str, ULONG_MAX, -ULONG_MAX);
+	printedPointer2 = printf(str, ULONG_MAX, -ULONG_MAX);
+
+	ft_printf("%d\n", printedPointer1);
+	ft_printf("%d\nn", printedPointer2);
+
+	printf("%lu %lu", ULONG_MAX, -ULONG_MAX);
+	/*
+	//Numbers
+
 	ft_printf("MAC printf\t");
-	ft_printf(" %p %p \n", LONG_MIN, LONG_MAX);
+	printf(" %d \n", INT_MIN);
+	ft_printf("RAM printf\t");
+	ft_printf(" %d \n\n", INT_MIN);
 
+	ft_printf("MAC printf\t");
+	printf(" %i \n", INT_MIN);
+	ft_printf("RAM printf\t");
+	ft_printf(" %i \n", INT_MIN);
 
+	//Unsigned
+	unsigned int	a;
+
+	a = UINT_MAX;
+
+	ft_printf("MAC printf\t");
+	printf(" %u \n", a);
+	ft_printf("RAM printf\t");
+	ft_printf(" %u \n", a);
+
+	//Hexadecimal
+
+	*/
 	return (0);
 }
 ```
