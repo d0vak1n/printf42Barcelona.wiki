@@ -102,14 +102,40 @@ int	main(void)
 
 	//Hexadecimal
 
+	ft_printf("--Hexadecimal--\n\n");
+
+	printf("Long Max: %lu\n", LONG_MAX);
+	printf("Long Min: %lu\n\n", LONG_MIN);
+
 	char *str2;
 	str2 = "%x \n\n";
 
-	printf("Result: \n");
-	printf("%d\n\n", ft_printf(str2, 156));
+	printf("Result LONG_MAX: \n");
+	printf("%d\n\n", ft_printf(str2, LONG_MAX));
 
-	printf("Expected: \n");
-	printf("%d\n\n", printf(str2, 156));
+	printf("Expected LONG_MAX: \n");
+	printf("%d\n\n", printf(str2, LONG_MAX));
+
+	printf("Result LONG_MIN: \n");
+	printf("%d\n\n", ft_printf(str2, LONG_MIN));
+
+	printf("Expected LONG_MIN: \n");
+	printf("%d\n\n", printf(str2, LONG_MIN));
+
+		char *str3;
+	str3 = "%X \n\n";
+
+	printf("Result LONG_MAX: \n");
+	printf("%d\n\n", ft_printf(str3, LONG_MAX));
+
+	printf("Expected LONG_MAX: \n");
+	printf("%d\n\n", printf(str3, LONG_MAX));
+
+	printf("Result LONG_MIN: \n");
+	printf("%d\n\n", ft_printf(str3, LONG_MIN));
+
+	printf("Expected LONG_MIN: \n");
+	printf("%d\n\n", printf(str3, LONG_MIN));
 	return (0);
 }
 ```
