@@ -10,6 +10,7 @@ Testing file
 
 int	main(void)
 {
+	ft_printf("--Chars--\n\n");
 
 	ft_printf("%c", 'a');
 	char i = 'a';
@@ -27,7 +28,7 @@ int	main(void)
 	
 
 	//Strings
-	ft_printf("STRINGS: \n\n");
+	ft_printf("--Strings--\n\n");
 
 	ft_printf("MAC printf\t");
 	printf("NULL %s NULL\n", NULL);
@@ -37,7 +38,7 @@ int	main(void)
 
 	//Pointers
 	
-	ft_printf("POINTERS: \n\n");
+	ft_printf("--Ponters--\n\n");
 	int one;
 	int *uno;
 
@@ -79,7 +80,7 @@ int	main(void)
 
 	
 	//Numbers
-
+	ft_printf("--Numbers--\n\n");	
 	ft_printf("MAC printf\t");
 	printf(" %d \n", INT_MIN);
 	ft_printf("RAM printf\t");
@@ -102,7 +103,7 @@ int	main(void)
 
 	//Hexadecimal
 
-	ft_printf("--Hexadecimal--\n\n");
+	ft_printf("--Hexadecimals--\n\n");
 
 	printf("Long Max: %lu\n", LONG_MAX);
 	printf("Long Min: %lu\n\n", LONG_MIN);
