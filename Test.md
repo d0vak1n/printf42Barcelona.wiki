@@ -31,10 +31,10 @@ int	main(void)
 	ft_printf("--Strings--\n\n");
 
 	ft_printf("MAC printf\t");
-	printf("NULL %s NULL\n", NULL);
+	printf("NULL %p NULL\n", NULL);
 
 	ft_printf("RAUL ft_printf\t");
-	ft_printf("NULL %s NULL\n", NULL);
+	ft_printf("NULL %p NULL\n", NULL);
 
 	//Pointers
 	
@@ -137,6 +137,10 @@ int	main(void)
 
 	printf("Expected LONG_MIN: \n");
 	printf("%d\n\n", printf(str3, LONG_MIN));
+
+	printf("Original: %p\n", NULL);
+	ft_printf("Mine: %p\n", NULL);
+
 	return (0);
 }
 ```
